@@ -10,11 +10,13 @@ Site: [francinesoares.dev](https://francinesoares.dev)
 - React 19 e TypeScript
 - Tailwind CSS 4
 - next-intl para internacionalização
-- Base UI, Lucide e React Icons
+- Lucide para ícones
 - Vitest para testes
 - Resend para o formulário de contato
 
 ## Desenvolvimento local
+
+Requer Node.js 22.12 ou superior.
 
 ```bash
 npm install
