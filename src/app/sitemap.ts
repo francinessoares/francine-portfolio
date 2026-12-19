@@ -1,20 +1,22 @@
 import type { MetadataRoute } from "next";
 
 import { siteUrl } from "@/config/site";
-
-const routes = [
-  { path: "", changeFrequency: "weekly" as const, priority: 1 },
-  { path: "/servicos", changeFrequency: "monthly" as const, priority: 0.9 },
-  { path: "/projetos", changeFrequency: "monthly" as const, priority: 0.8 },
-  { path: "/sobre", changeFrequency: "monthly" as const, priority: 0.7 },
-  { path: "/contato", changeFrequency: "monthly" as const, priority: 0.8 },
-  { path: "/stack", changeFrequency: "monthly" as const, priority: 0.5 },
-] as const;
+import { localizedSections, type PortfolioSection } from "@/i18n/paths";
+import { routing } from "@/i18n/routing";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  return routes.map(({ path, changeFrequency, priority }) => ({
-    url: path ? `${siteUrl}${path}` : siteUrl,
-    changeFrequency,
-    priority,
-  }));
+  const localizedUrls: MetadataRoute.Sitemap = routing.locales.flatMap((locale) => [
+    {
+      url: `${siteUrl}/${locale}`,
+      changeFrequency: "weekly",
+      priority: 1,
+    },
+    ...(Object.keys(localizedSections) as PortfolioSection[]).map((section) => ({
+      url: `${siteUrl}/${locale}/${localizedSections[section][locale]}`,
+      changeFrequency: "monthly" as const,
+      priority: section === "projects" ? 0.8 : 0.6,
+    })),
+  ]);
+
+  return localizedUrls;
 }

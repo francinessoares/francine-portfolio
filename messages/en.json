@@ -1,0 +1,148 @@
+{
+  "navigation": {
+    "home": "Home",
+    "about": "About",
+    "projects": "Projects",
+    "experiments": "Experiments",
+    "notes": "Notes",
+    "contact": "Contact",
+    "menu": "Open navigation menu",
+    "closeMenu": "Close navigation menu",
+    "mainNav": "Main navigation",
+    "language": "Language"
+  },
+  "home": {
+    "eyebrow": "HI, I'M FRANCINE",
+    "roleFirst": "FRONT-END",
+    "roleAccent": "ENGINEER.",
+    "heroSubtitle": "BUILDING DIGITAL PRODUCTS.",
+    "positioning": "Web Engineering · AI-Powered Products",
+    "description": "Software developer with 7 years of experience building web and mobile applications. I work with React, Angular, Next.js, and TypeScript, connecting engineering, interface architecture, and user experience to build digital products.",
+    "projectsCta": "Explore my projects",
+    "aboutCta": "About me",
+    "portraitAlt": "Illustration of Francine wearing headphones at her laptop, with her cat beside her in her workspace",
+    "profilePhotoAlt": "Professional portrait of Francine Soares with teal and magenta lighting.",
+    "experienceLink": "Explore my background",
+    "aboutEyebrow": "MY BACKGROUND",
+    "aboutTitle": "Beyond interfaces, I like building solutions.",
+    "aboutBody": "I’m a software developer with 7 years of experience building web and mobile applications. Throughout my career, I’ve worked with different technologies, helped modernize systems, and built interfaces for products and enterprise platforms.",
+    "aboutSecond": "I’m especially interested in Front-End architecture, performance, design systems, and product development. I’m also deepening my knowledge of backend development and AI, exploring new ways to build more complete applications.",
+    "skillsTitle": "SPECIALTIES & SKILLS",
+    "skillsFrontEndTitle": "FRONT-END ENGINEERING",
+    "skillsFrontEnd": ["React", "Angular", "Next.js", "TypeScript", "JavaScript", "Design Systems", "Microfrontends"],
+    "skillsWebMobileTitle": "WEB & MOBILE",
+    "skillsWebMobile": ["React Native", "Responsive Interfaces", "API Integration", "Performance", "Accessibility"],
+    "skillsSoftwareTitle": "SOFTWARE ENGINEERING",
+    "skillsSoftware": ["Node.js", "REST APIs", "Git", "CI/CD", "Testing", "Software Architecture"],
+    "skillsAiTitle": "AI & PRODUCT DEVELOPMENT",
+    "skillsAi": ["LLM Integration", "AI-powered Applications", "Prompt Engineering", "AI Development Workflows"],
+    "skillsDevelopmentNote": "Backend, software architecture, and AI are areas I’m actively deepening; they don’t represent established professional specializations at this stage.",
+    "projectsEyebrow": "SELECTED WORK",
+    "projectsTitle": "Projects I’ve helped build.",
+    "projectsIntro": "A product of my own and lessons from enterprise work — with real context, no made-up metrics.",
+    "allProjects": "Explore projects",
+    "evuflowTitle": "EvuFlow — AI-powered fitness platform",
+    "evuflowDescription": "A digital product for body and posture analysis that explores AI to turn data into useful information for workout personalization and physical progress tracking.",
+    "evuflowFocus": "Product development, user experience, and AI capabilities under exploration",
+    "corporateTitle": "Portal da Fazenda — Enterprise Platform",
+    "corporateDescription": "Experience developing and evolving enterprise applications, contributing to legacy-system modernization and the creation of scalable, consistent interfaces.",
+    "corporateFocus": "System modernization and enterprise interface development",
+    "experimentsEyebrow": "PLAYGROUND",
+    "experimentsTitle": "Experimenting is part of building.",
+    "experimentsIntro": "A space to explore technologies, test ideas, and build small experiences. I share experiments with interfaces, tools, AI, and new approaches to development.",
+    "experimentCss": "CSS experiments",
+    "experimentAnimation": "Animation and motion",
+    "experimentComponents": "React components",
+    "experimentInteractions": "Interface interactions",
+    "experimentAi": "AI proofs of concept",
+    "viewExperiments": "Visit the playground",
+    "notesEyebrow": "OPEN NOTEBOOK",
+    "notesTitle": "Development notes.",
+    "notesIntro": "Learnings, discoveries, and reflections on software engineering, Front-End development, AI, and building digital products.",
+    "viewNotes": "About the notes",
+    "contactEyebrow": "SAY HELLO",
+    "contactTitle": "Let’s build something interesting.",
+    "contactIntro": "I’m open to conversations about opportunities, product development, software engineering, and projects involving technology and thoughtful problem-solving.",
+    "contactCta": "Get in touch",
+    "technologies": {
+      "angular": "5 years",
+      "react": "2 years",
+      "nextjs": "2 years",
+      "reactNative": "1 year"
+    }
+  },
+  "projects": {
+    "stackLabel": "STACK",
+    "focusLabel": "MY ROLE",
+    "visit": "Visit EvuFlow",
+    "technologies": ["Next.js", "TypeScript", "AI", "Supabase"],
+    "corporateTechnologies": ["React", "Angular", "TypeScript", "Microfrontends", "Design Systems", "Performance"]
+  },
+  "contactForm": {
+    "name": "Name",
+    "namePlaceholder": "Your name",
+    "email": "Email",
+    "emailPlaceholder": "you@email.com",
+    "subject": "Subject",
+    "subjectPlaceholder": "What would you like to discuss?",
+    "message": "Message",
+    "messagePlaceholder": "Tell me a little about the opportunity or idea.",
+    "submit": "Send message",
+    "submitting": "Sending...",
+    "success": "Message sent. Thanks for reaching out — I'll get back to you soon.",
+    "sendAnother": "Send another message",
+    "error": "Your message couldn't be sent. Please try again in a few minutes.",
+    "invalidPayload": "We couldn't validate the submitted information.",
+    "requiredFields": "Enter your name, email, and message.",
+    "invalidEmail": "Enter a valid email address.",
+    "serviceUnavailable": "The contact form is temporarily unavailable. Please try again later."
+  },
+  "pages": {
+    "about": {
+      "eyebrow": "ABOUT ME",
+      "title": "Beyond interfaces, I like building solutions.",
+      "description": "My background brings together Front-End engineering, web and mobile applications, and product development. I’m also expanding that experience by deepening my knowledge of backend development and AI."
+    },
+    "experience": {
+      "eyebrow": "BACKGROUND",
+      "title": "Product experience and interface engineering.",
+      "description": "My background includes building web and mobile applications, modernizing systems, and collaborating with product teams. The durations below describe time with each technology, not separate chronological chapters.",
+      "responsibilitiesTitle": "WHAT I DO",
+      "responsibility1": "Build and evolve web and mobile applications.",
+      "responsibility2": "Modernize legacy systems and evolve Front-End architecture.",
+      "responsibility3": "Create and maintain components and design systems.",
+      "responsibility4": "Care for quality through automated testing, performance, and CI/CD."
+    },
+    "projects": {
+      "eyebrow": "PROJECTS",
+      "title": "Digital products and enterprise experience.",
+      "description": "From product development to enterprise applications, these projects show different contexts of my Front-End engineering work."
+    },
+    "experiments": {
+      "eyebrow": "EXPERIMENTS",
+      "title": "Experimenting is part of building.",
+      "description": "A space to explore technologies, test ideas, and build small experiences with interfaces, tools, AI, and new approaches to development.",
+      "empty": "I’m getting the first experiments ready to share here."
+    },
+    "notes": {
+      "eyebrow": "NOTES",
+      "title": "Development notes.",
+      "description": "Learnings, discoveries, and reflections on software engineering, Front-End development, AI, and building digital products.",
+      "empty": "I haven’t published any notes yet. Check back soon."
+    },
+    "contact": {
+      "eyebrow": "CONTACT",
+      "title": "Let’s build something interesting.",
+      "description": "I’m open to conversations about opportunities, product development, software engineering, and projects involving technology and thoughtful problem-solving.",
+      "email": "Send an email",
+      "github": "GitHub",
+      "linkedin": "LinkedIn",
+      "formHeading": "Send me a message."
+    }
+  },
+  "footer": {
+    "availability": "Open to conversations about Front-End engineering, digital products, and good opportunities.",
+    "copyright": "Francine Soares",
+    "backToTop": "Back to top"
+  }
+}

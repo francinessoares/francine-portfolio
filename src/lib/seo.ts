@@ -14,9 +14,9 @@ type PageMetadataInput = {
 
 export const socialImage = {
   url: siteConfig.ogImage,
-  width: 1055,
-  height: 1491,
-  alt: `${siteConfig.name} — criação de sites profissionais em Florianópolis`,
+  width: 768,
+  height: 768,
+  alt: `${siteConfig.name} — Front-End Engineer, Web Engineering e AI-Powered Products`,
 } as const;
 
 const indexableRobots: Metadata["robots"] = {
@@ -91,20 +91,7 @@ export const rootMetadata: Metadata = {
     google: "qKbevewQ7IeBfr4P14PVPPt52Dw_liSXDLpG6Z456qU",
   },
   icons: {
-    icon: [
-      { url: "/favicon.ico", sizes: "any" },
-      {
-        url: "/favicon-32x32.png",
-        type: "image/png",
-        sizes: "32x32",
-      },
-      {
-        url: "/favicon-48x48.png",
-        type: "image/png",
-        sizes: "48x48",
-      },
-    ],
-    apple: "/apple-touch-icon.png",
+    icon: "/favicon.ico",
   },
   openGraph: {
     siteName: siteConfig.name,

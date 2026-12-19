@@ -3,18 +3,15 @@
 import { useState, type FormEvent } from "react";
 import { Send } from "lucide-react";
 
-import { primaryButtonClass } from "@/components/primitives/button-styles";
-import { Button } from "@/components/ui/button";
-import { useTranslations } from "@/i18n/context";
-import { cn } from "@/lib/utils";
+import { useTranslations } from "next-intl";
 
-const fieldClass = cn(
+const fieldClass = [
   "w-full rounded-[10px] border border-white/[0.08] bg-white/[0.03] px-[14px] py-[12px]",
   "text-[14px] leading-[22px] text-fg-primary placeholder:text-fg-faint",
   "outline-none transition-premium",
   "hover:border-white/[0.12]",
   "focus:border-accent/40 focus:bg-white/[0.04] focus:ring-[3px] focus:ring-accent/15",
-);
+].join(" ");
 
 const labelClass =
   "mb-[8px] block text-[12px] font-medium tracking-[0.04em] text-fg-muted uppercase";
@@ -27,8 +24,14 @@ type ContactFormProps = {
 };
 
 export function ContactForm({ className, initialSubject = "" }: ContactFormProps) {
-  const t = useTranslations();
-  const copy = t.contact.form;
+  const t = useTranslations("contactForm");
+  const errorMessages: Record<string, string> = {
+    invalid_payload: t("invalidPayload"),
+    required_fields: t("requiredFields"),
+    invalid_email: t("invalidEmail"),
+    service_unavailable: t("serviceUnavailable"),
+    send_failed: t("error"),
+  };
 
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
@@ -58,11 +61,15 @@ export function ContactForm({ className, initialSubject = "" }: ContactFormProps
         }),
       });
 
-      const data = (await response.json()) as { error?: string };
+      const data = (await response.json()) as { error?: unknown };
 
       if (!response.ok) {
         setStatus("error");
-        setErrorMessage(data.error ?? copy.error);
+        setErrorMessage(
+          typeof data.error === "string"
+            ? errorMessages[data.error] ?? t("error")
+            : t("error"),
+        );
         return;
       }
 
@@ -74,28 +81,25 @@ export function ContactForm({ className, initialSubject = "" }: ContactFormProps
       setHoneypot("");
     } catch {
       setStatus("error");
-      setErrorMessage(copy.error);
+      setErrorMessage(t("error"));
     }
   }
 
   if (status === "success") {
     return (
       <div
-        className={cn(
-          "rounded-[16px] border border-accent/25 bg-accent-muted px-[24px] py-[32px] text-center",
-          className,
-        )}
+        className={`rounded-[16px] border border-accent/25 bg-accent-muted px-[24px] py-[32px] text-center ${className ?? ""}`}
         role="status"
       >
         <p className="text-[16px] font-medium tracking-[-0.02em] text-fg-primary">
-          {copy.success}
+          {t("success")}
         </p>
         <button
           type="button"
           className="focus-ring mt-[16px] text-[14px] text-accent-light underline-offset-4 hover:underline"
           onClick={() => setStatus("idle")}
         >
-          {copy.sendAnother}
+          {t("sendAnother")}
         </button>
       </div>
     );
@@ -104,13 +108,13 @@ export function ContactForm({ className, initialSubject = "" }: ContactFormProps
   return (
     <form
       onSubmit={handleSubmit}
-      className={cn("relative flex flex-col gap-[20px]", className)}
+      className={`relative flex flex-col gap-[20px] ${className ?? ""}`}
       noValidate
     >
       <div className="grid gap-[20px] sm:grid-cols-2">
         <div>
           <label htmlFor="contact-name" className={labelClass}>
-            {copy.name}
+            {t("name")}
           </label>
           <input
             id="contact-name"
@@ -119,7 +123,7 @@ export function ContactForm({ className, initialSubject = "" }: ContactFormProps
             required
             autoComplete="name"
             maxLength={120}
-            placeholder={copy.namePlaceholder}
+            placeholder={t("namePlaceholder")}
             className={fieldClass}
             value={name}
             onChange={(event) => setName(event.target.value)}
@@ -128,7 +132,7 @@ export function ContactForm({ className, initialSubject = "" }: ContactFormProps
 
         <div>
           <label htmlFor="contact-email" className={labelClass}>
-            {copy.email}
+            {t("email")}
           </label>
           <input
             id="contact-email"
@@ -137,7 +141,7 @@ export function ContactForm({ className, initialSubject = "" }: ContactFormProps
             required
             autoComplete="email"
             maxLength={160}
-            placeholder={copy.emailPlaceholder}
+            placeholder={t("emailPlaceholder")}
             className={fieldClass}
             value={email}
             onChange={(event) => setEmail(event.target.value)}
@@ -147,14 +151,14 @@ export function ContactForm({ className, initialSubject = "" }: ContactFormProps
 
       <div>
         <label htmlFor="contact-subject" className={labelClass}>
-          {copy.subject}
+          {t("subject")}
         </label>
         <input
           id="contact-subject"
           name="subject"
           type="text"
           maxLength={160}
-          placeholder={copy.subjectPlaceholder}
+          placeholder={t("subjectPlaceholder")}
           className={fieldClass}
           value={subject}
           onChange={(event) => setSubject(event.target.value)}
@@ -163,7 +167,7 @@ export function ContactForm({ className, initialSubject = "" }: ContactFormProps
 
       <div>
         <label htmlFor="contact-message" className={labelClass}>
-          {copy.message}
+          {t("message")}
         </label>
         <textarea
           id="contact-message"
@@ -171,8 +175,8 @@ export function ContactForm({ className, initialSubject = "" }: ContactFormProps
           required
           rows={5}
           maxLength={4000}
-          placeholder={copy.messagePlaceholder}
-          className={cn(fieldClass, "min-h-[140px] resize-y")}
+          placeholder={t("messagePlaceholder")}
+          className={`${fieldClass} min-h-[140px] resize-y`}
           value={message}
           onChange={(event) => setMessage(event.target.value)}
         />
@@ -198,20 +202,19 @@ export function ContactForm({ className, initialSubject = "" }: ContactFormProps
 
       {status === "error" ? (
         <p className="text-[14px] text-red-400" role="alert">
-          {errorMessage || copy.error}
+          {errorMessage || t("error")}
         </p>
       ) : null}
 
       <div className="flex justify-start">
-        <Button
+        <button
           type="submit"
-          size="lg"
           disabled={status === "submitting"}
-          className={cn(primaryButtonClass, "gap-[8px] disabled:opacity-60")}
+          className="portfolio-button portfolio-button-primary disabled:cursor-not-allowed disabled:opacity-60"
         >
-          <Send className="size-[15px]" strokeWidth={1.75} />
-          {status === "submitting" ? copy.submitting : copy.submit}
-        </Button>
+          <Send className="size-[15px]" strokeWidth={1.75} aria-hidden="true" />
+          {status === "submitting" ? t("submitting") : t("submit")}
+        </button>
       </div>
     </form>
   );

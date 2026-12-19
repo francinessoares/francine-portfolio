@@ -1,0 +1,148 @@
+{
+  "navigation": {
+    "home": "Início",
+    "about": "Sobre",
+    "projects": "Projetos",
+    "experiments": "Experimentos",
+    "notes": "Notas",
+    "contact": "Contato",
+    "menu": "Abrir menu de navegação",
+    "closeMenu": "Fechar menu de navegação",
+    "mainNav": "Navegação principal",
+    "language": "Idioma"
+  },
+  "home": {
+    "eyebrow": "OI, EU SOU A FRANCINE",
+    "roleFirst": "FRONT-END",
+    "roleAccent": "ENGINEER.",
+    "heroSubtitle": "BUILDING DIGITAL PRODUCTS.",
+    "positioning": "Web Engineering · AI-Powered Products",
+    "description": "Desenvolvedora de software com 7 anos de experiência na construção de aplicações web e mobile. Trabalho com React, Angular, Next.js e TypeScript, conectando engenharia, arquitetura de interfaces e experiência do usuário para construir produtos digitais.",
+    "projectsCta": "Conheça meus projetos",
+    "aboutCta": "Sobre mim",
+    "portraitAlt": "Ilustração da Francine com fones de ouvido diante do laptop, acompanhada por seu gato no cantinho de trabalho",
+    "profilePhotoAlt": "Retrato profissional da Francine Soares com iluminação em tons teal e magenta.",
+    "experienceLink": "Conheça minha trajetória",
+    "aboutEyebrow": "TRAJETÓRIA",
+    "aboutTitle": "Além das interfaces, gosto de construir soluções.",
+    "aboutBody": "Sou desenvolvedora de software com 7 anos de experiência em aplicações web e mobile. Ao longo da minha trajetória, trabalhei com diferentes tecnologias, participei da modernização de sistemas e da construção de interfaces para produtos e plataformas empresariais.",
+    "aboutSecond": "Tenho interesse especial em arquitetura Front-End, performance, design systems e desenvolvimento de produtos. Atualmente, também estou aprofundando meus conhecimentos em Backend e inteligência artificial, explorando novas possibilidades para construir aplicações cada vez mais completas.",
+    "skillsTitle": "ESPECIALIDADES E COMPETÊNCIAS",
+    "skillsFrontEndTitle": "FRONT-END ENGINEERING",
+    "skillsFrontEnd": ["React", "Angular", "Next.js", "TypeScript", "JavaScript", "Design Systems", "Microfrontends"],
+    "skillsWebMobileTitle": "WEB & MOBILE",
+    "skillsWebMobile": ["React Native", "Interfaces Responsivas", "Integração de APIs", "Performance", "Acessibilidade"],
+    "skillsSoftwareTitle": "SOFTWARE ENGINEERING",
+    "skillsSoftware": ["Node.js", "REST APIs", "Git", "CI/CD", "Testes", "Arquitetura de Software"],
+    "skillsAiTitle": "AI & PRODUCT DEVELOPMENT",
+    "skillsAi": ["Integração com LLMs", "Aplicações com IA", "Engenharia de Prompt", "Workflows de desenvolvimento com IA"],
+    "skillsDevelopmentNote": "Backend, arquitetura de software e inteligência artificial são áreas que estou aprofundando; não representam uma atuação profissional consolidada neste momento.",
+    "projectsEyebrow": "TRABALHO SELECIONADO",
+    "projectsTitle": "Projetos em que coloquei a mão no código.",
+    "projectsIntro": "Um produto próprio e aprendizados de projetos corporativos — com contexto real, sem números inventados.",
+    "allProjects": "Explorar projetos",
+    "evuflowTitle": "EvuFlow — AI-powered fitness platform",
+    "evuflowDescription": "Um produto digital voltado à análise corporal e postural, que explora inteligência artificial para transformar dados em informações úteis para personalização de treinos e acompanhamento físico.",
+    "evuflowFocus": "Desenvolvimento de produto, experiência do usuário e recursos de IA em exploração",
+    "corporateTitle": "Portal da Fazenda — Enterprise Platform",
+    "corporateDescription": "Experiência no desenvolvimento e evolução de aplicações empresariais, participando da modernização de sistemas legados e da construção de interfaces escaláveis e consistentes.",
+    "corporateFocus": "Modernização de sistemas e evolução de interfaces empresariais",
+    "experimentsEyebrow": "LABORATÓRIO",
+    "experimentsTitle": "Experimentar também faz parte de construir.",
+    "experimentsIntro": "Um espaço para explorar tecnologias, testar ideias e desenvolver pequenas experiências. Aqui compartilho experimentos com interfaces, ferramentas, inteligência artificial e novas abordagens de desenvolvimento.",
+    "experimentCss": "Experimentos com CSS",
+    "experimentAnimation": "Animações e movimento",
+    "experimentComponents": "Componentes React",
+    "experimentInteractions": "Interações de interface",
+    "experimentAi": "Provas de conceito com IA",
+    "viewExperiments": "Ver o laboratório",
+    "notesEyebrow": "CADERNO ABERTO",
+    "notesTitle": "Notas de desenvolvimento.",
+    "notesIntro": "Aprendizados, descobertas e reflexões sobre engenharia de software, desenvolvimento Front-End, inteligência artificial e construção de produtos digitais.",
+    "viewNotes": "Sobre as notas",
+    "contactEyebrow": "VAMOS CONVERSAR",
+    "contactTitle": "Vamos construir algo interessante?",
+    "contactIntro": "Estou aberta a conversar sobre oportunidades, desenvolvimento de produtos, engenharia de software e projetos que envolvam tecnologia e inovação.",
+    "contactCta": "Entre em contato",
+    "technologies": {
+      "angular": "5 anos",
+      "react": "2 anos",
+      "nextjs": "2 anos",
+      "reactNative": "1 ano"
+    }
+  },
+  "projects": {
+    "stackLabel": "STACK",
+    "focusLabel": "NO PROJETO",
+    "visit": "Visitar EvuFlow",
+    "technologies": ["Next.js", "TypeScript", "IA", "Supabase"],
+    "corporateTechnologies": ["React", "Angular", "TypeScript", "Microfrontends", "Design Systems", "Performance"]
+  },
+  "contactForm": {
+    "name": "Nome",
+    "namePlaceholder": "Seu nome",
+    "email": "E-mail",
+    "emailPlaceholder": "seu@email.com",
+    "subject": "Assunto",
+    "subjectPlaceholder": "Sobre o que gostaria de conversar?",
+    "message": "Mensagem",
+    "messagePlaceholder": "Conte um pouco sobre a oportunidade ou ideia.",
+    "submit": "Enviar mensagem",
+    "submitting": "Enviando...",
+    "success": "Mensagem enviada. Obrigada por entrar em contato; respondo em breve.",
+    "sendAnother": "Enviar outra mensagem",
+    "error": "Não foi possível enviar agora. Tente novamente em alguns minutos.",
+    "invalidPayload": "Não foi possível validar os dados enviados.",
+    "requiredFields": "Preencha nome, e-mail e mensagem.",
+    "invalidEmail": "Informe um e-mail válido.",
+    "serviceUnavailable": "O formulário está temporariamente indisponível. Tente novamente mais tarde."
+  },
+  "pages": {
+    "about": {
+      "eyebrow": "SOBRE MIM",
+      "title": "Além das interfaces, gosto de construir soluções.",
+      "description": "Minha trajetória une engenharia Front-End, aplicações web e mobile e evolução de produtos digitais. Hoje, também amplio esse repertório aprofundando meus conhecimentos em Backend e inteligência artificial."
+    },
+    "experience": {
+      "eyebrow": "TRAJETÓRIA",
+      "title": "Experiência em produtos e engenharia de interfaces.",
+      "description": "Minha trajetória combina desenvolvimento de aplicações web e mobile, modernização de sistemas e colaboração com times de produto. Os períodos abaixo são por tecnologia e não representam etapas cronológicas separadas.",
+      "responsibilitiesTitle": "NO DIA A DIA",
+      "responsibility1": "Desenvolvimento e evolução de aplicações web e mobile.",
+      "responsibility2": "Modernização de sistemas legados e evolução da arquitetura Front-End.",
+      "responsibility3": "Criação e manutenção de componentes e Design Systems.",
+      "responsibility4": "Atenção à qualidade com testes automatizados, performance e CI/CD."
+    },
+    "projects": {
+      "eyebrow": "PROJETOS",
+      "title": "Produtos digitais e experiência corporativa.",
+      "description": "Do desenvolvimento de produto às aplicações empresariais, estes projetos mostram contextos diferentes da minha experiência em engenharia Front-End."
+    },
+    "experiments": {
+      "eyebrow": "EXPERIMENTOS",
+      "title": "Experimentar também faz parte de construir.",
+      "description": "Um espaço para explorar tecnologias, testar ideias e desenvolver pequenas experiências com interfaces, ferramentas, inteligência artificial e novas abordagens de desenvolvimento.",
+      "empty": "Estou organizando os primeiros experimentos para publicar aqui."
+    },
+    "notes": {
+      "eyebrow": "NOTAS",
+      "title": "Notas de desenvolvimento.",
+      "description": "Aprendizados, descobertas e reflexões sobre engenharia de software, desenvolvimento Front-End, inteligência artificial e construção de produtos digitais.",
+      "empty": "Ainda não publiquei nenhuma nota. Volte em breve."
+    },
+    "contact": {
+      "eyebrow": "CONTATO",
+      "title": "Vamos construir algo interessante?",
+      "description": "Estou aberta a conversar sobre oportunidades, desenvolvimento de produtos, engenharia de software e projetos que envolvam tecnologia e inovação.",
+      "email": "Enviar um e-mail",
+      "github": "GitHub",
+      "linkedin": "LinkedIn",
+      "formHeading": "Envie uma mensagem."
+    }
+  },
+  "footer": {
+    "availability": "Aberta a conversas sobre engenharia Front-End, produtos digitais e boas oportunidades.",
+    "copyright": "Francine Soares",
+    "backToTop": "Voltar ao início"
+  }
+}

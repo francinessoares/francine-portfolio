@@ -24,7 +24,10 @@ export async function POST(request: Request) {
   try {
     payload = (await request.json()) as ContactPayload;
   } catch {
-    return NextResponse.json({ error: "Payload inválido." }, { status: 400 });
+    return NextResponse.json(
+      { error: "invalid_payload" },
+      { status: 400 },
+    );
   }
 
   // Honeypot: bots that fill hidden fields are silently accepted
@@ -42,19 +45,19 @@ export async function POST(request: Request) {
 
   if (!name || !email || !message) {
     return NextResponse.json(
-      { error: "Preencha nome, e-mail e mensagem." },
+      { error: "required_fields" },
       { status: 400 },
     );
   }
 
   if (!EMAIL_REGEX.test(email)) {
-    return NextResponse.json({ error: "E-mail inválido." }, { status: 400 });
+    return NextResponse.json({ error: "invalid_email" }, { status: 400 });
   }
 
   const apiKey = process.env.RESEND_API_KEY;
   if (!apiKey) {
     return NextResponse.json(
-      { error: "Serviço de e-mail não configurado." },
+      { error: "service_unavailable" },
       { status: 503 },
     );
   }
@@ -86,13 +89,8 @@ export async function POST(request: Request) {
 
     if (error) {
       console.error("[contact] Resend error:", error);
-      const isDev = process.env.NODE_ENV === "development";
       return NextResponse.json(
-        {
-          error: isDev
-            ? `Resend: ${error.message}`
-            : "Não foi possível enviar a mensagem.",
-        },
+        { error: "send_failed" },
         { status: 502 },
       );
     }
@@ -105,7 +103,7 @@ export async function POST(request: Request) {
   } catch (error) {
     console.error("[contact] unexpected error:", error);
     return NextResponse.json(
-      { error: "Não foi possível enviar a mensagem." },
+      { error: "send_failed" },
       { status: 502 },
     );
   }
