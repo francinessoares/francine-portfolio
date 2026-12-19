@@ -2043,10 +2043,35 @@
       }
 
       .portfolio-header {
-        top: 8px;
-        min-height: 58px;
+        top: calc(8px + env(safe-area-inset-top, 0px));
+        width: min(100% - 28px, 560px);
+        min-height: 60px;
         margin-top: 8px;
-        padding: 8px 11px;
+        gap: 10px;
+        padding: 8px 12px;
+      }
+
+      .portfolio-brand {
+        gap: 8px;
+        font-size: 14px;
+      }
+
+      .portfolio-brand-copy strong {
+        font-size: 14px;
+      }
+
+      .portfolio-brand-mark {
+        width: 32px;
+        height: 32px;
+      }
+
+      .portfolio-header-actions {
+        flex: 0 0 auto;
+        gap: 8px;
+      }
+
+      .portfolio-language-link {
+        padding-inline: 6px;
       }
 
       .portfolio-desktop-nav {
@@ -2088,39 +2113,55 @@
         background: var(--portfolio-elevated);
       }
 
-      .portfolio-hero {
-        min-height: auto;
+      .portfolio-hero.portfolio-container {
+        width: 100%;
+        min-height: 100vh;
+        min-height: 100svh;
         grid-template-columns: 1fr;
+        align-items: start;
         gap: 0;
-        padding: 96px 18px 26px;
+        padding: calc(96px + env(safe-area-inset-top, 0px)) 18px 0;
       }
 
       .portfolio-hero-copy {
-        padding: 16px 0 0;
+        padding: 16px 0 clamp(320px, 42svh, 430px);
       }
 
       .portfolio-hero h1 {
         max-width: 100%;
-        font-size: clamp(28px, 9vw, 44px);
+        font-size: clamp(32px, 9vw, 44px);
       }
 
       .portfolio-hero-description {
         font-size: 15px;
+        line-height: 1.6;
+      }
+
+      .portfolio-actions {
+        gap: 8px;
+      }
+
+      .portfolio-actions .portfolio-button {
+        padding-inline: 15px;
       }
 
       .portfolio-hero::before {
         background:
-          linear-gradient(180deg, #080D12 0%, rgb(8 13 18 / 48%) 56%, transparent 76%, #080D12 100%),
-          radial-gradient(ellipse at 70% 76%, rgb(0 191 165 / 10%), transparent 48%);
+          linear-gradient(180deg, #080D12 0%, #080D12 48%, rgb(8 13 18 / 88%) 62%, rgb(8 13 18 / 24%) 78%, transparent 94%),
+          radial-gradient(ellipse at 72% 82%, rgb(0 191 165 / 12%), transparent 54%);
+      }
+
+      .portfolio-hero::after {
+        height: 12%;
+        background: linear-gradient(180deg, transparent, #080D12 100%);
       }
 
       .portfolio-character {
-        position: relative;
-        inset: auto;
-        width: calc(100% + 36px);
-        height: clamp(240px, 72vw, 320px);
-        min-height: 0;
-        margin: 12px -18px 0;
+        position: absolute;
+        inset: auto 0 0;
+        width: 100%;
+        height: clamp(320px, 40svh, 420px);
+        margin: 0;
       }
 
       .portfolio-character-image {
@@ -2129,6 +2170,10 @@
         max-height: none;
         object-fit: cover;
         object-position: 68% center;
+      }
+
+      .portfolio-scroll-cue {
+        display: none;
       }
 
       .portfolio-character-caption {
@@ -2284,22 +2329,40 @@
         width: min(100% - 28px, 560px);
       }
 
+      .portfolio-header {
+        width: calc(100% - 20px);
+        gap: 6px;
+        padding-inline: 9px;
+      }
+
       .portfolio-brand {
-        gap: 7px;
-        font-size: 12px;
+        gap: 6px;
+      }
+
+      .portfolio-brand-copy strong {
+        font-size: 13px;
       }
 
       .portfolio-brand-mark {
-        width: 29px;
-        height: 29px;
+        width: 28px;
+        height: 28px;
       }
 
       .portfolio-header-actions {
-        gap: 7px;
+        gap: 5px;
+      }
+
+      .portfolio-language-link {
+        padding: 4px 5px;
+      }
+
+      .portfolio-menu-toggle {
+        width: 34px;
+        height: 34px;
       }
 
       .portfolio-hero h1 {
-        font-size: 38px;
+        font-size: clamp(32px, 9vw, 36px);
       }
 
       .portfolio-hero-note {
