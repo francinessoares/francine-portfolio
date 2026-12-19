@@ -91,7 +91,11 @@ export const rootMetadata: Metadata = {
     google: "qKbevewQ7IeBfr4P14PVPPt52Dw_liSXDLpG6Z456qU",
   },
   icons: {
-    icon: "/favicon.ico",
+    icon: [
+      { url: "/favicon.ico", type: "image/x-icon", sizes: "32x32" },
+      { url: "/icon.png", type: "image/png", sizes: "192x192" },
+    ],
+    apple: [{ url: "/apple-icon.png", type: "image/png", sizes: "180x180" }],
   },
   openGraph: {
     siteName: siteConfig.name,

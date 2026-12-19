@@ -45,8 +45,16 @@ describe("metadata", () => {
     );
   });
 
-  it("uses only the favicon asset that exists in public", () => {
-    expect(rootMetadata.icons).toEqual({ icon: "/favicon.ico" });
+  it("declares the current favicon, general icon, and Apple touch icon", () => {
+    expect(rootMetadata.icons).toEqual({
+      icon: [
+        { url: "/favicon.ico", type: "image/x-icon", sizes: "32x32" },
+        { url: "/icon.png", type: "image/png", sizes: "192x192" },
+      ],
+      apple: [
+        { url: "/apple-icon.png", type: "image/png", sizes: "180x180" },
+      ],
+    });
   });
 
   it("keeps the translation trees aligned between Portuguese and English", () => {
